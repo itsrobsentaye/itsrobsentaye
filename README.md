@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hey,%Wellcome%20%F0%9F%91%8B&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=I'm%20Robsen%20%E2%80%94%20a%20beginner%20software%20engineer&descAlignY=58&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hey,%20Welcome%20%F0%9F%91%8B&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=I'm%20Robsen%20%E2%80%94%20a%20beginner%20software%20engineer&descAlignY=58&descAlign=50" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-EC4899?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robsen-taye-4484b7358)
 
@@ -39,8 +39,9 @@ Software engineer • AI explorer • Data science enthusiast
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itsrobsentaye&show_icons=true&theme=radical&hide_border=true&title_color=F472B6&icon_color=C084FC&text_color=D8B4FE&bg_color=0D1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsrobsentaye&layout=compact&theme=radical&hide_border=true&title_color=F472B6&text_color=D8B4FE&bg_color=0D1117" />
+[![Robsen's GitHub stats](https://github-readme-stats.vercel.app/api?username=itsrobsentaye&show_icons=true&theme=radical)](https://github.com/itsrobsentaye)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsrobsentaye&layout=compact&theme=radical)](https://github.com/itsrobsentaye)
 
 </div>
 
