@@ -39,9 +39,12 @@ Software engineer • AI explorer • Data science enthusiast
 
 <div align="center">
 
-[![Robsen's GitHub stats](https://github-readme-stats.vercel.app/api?username=itsrobsentaye&show_icons=true&theme=radical)](https://github.com/itsrobsentaye)
+[![View My GitHub Profile](https://img.shields.io/badge/View_My_GitHub_Profile-1F2937?style=for-the-badge&logo=github&logoColor=F472B6)](https://github.com/itsrobsentaye)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsrobsentaye&layout=compact&theme=radical)](https://github.com/itsrobsentaye)
+![Learning C++](https://img.shields.io/badge/Exploring-C++-A855F7?style=flat-square)
+![Learning Python](https://img.shields.io/badge/Exploring-Python-EC4899?style=flat-square)
+![Learning Java](https://img.shields.io/badge/Exploring-Java-F97316?style=flat-square)
+![Learning JavaScript](https://img.shields.io/badge/Exploring-JavaScript-FACC15?style=flat-square)
 
 </div>
 
