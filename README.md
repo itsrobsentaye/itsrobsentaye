@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hey%20Beautiful%20%F0%9F%91%8B&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=I'm%20Robsen%20%E2%80%94%20a%20beginner%20software%20engineer&descAlignY=58&descAlign=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hey,%Wellcome%20%F0%9F%91%8B&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=I'm%20Robsen%20%E2%80%94%20a%20beginner%20software%20engineer&descAlignY=58&descAlign=50" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-EC4899?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robsen-taye-4484b7358)
 
